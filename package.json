@@ -28,7 +28,7 @@
 		"globals": "^17.15.1"
 	},
 	"dependencies": {
-		"@trenskow/merge": "^0.1.72",
+		"@trenskow/merge": "^0.1.73",
 		"@trenskow/object-map": "^0.1.0"
 	}
 }
